@@ -1,4 +1,4 @@
 Welcome to the stx wiki!
 
 ### Modules
-- [xmemory](../xmemory)
+- [xmemory](xmemory)
